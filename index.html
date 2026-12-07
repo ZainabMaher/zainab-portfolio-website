@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="زينب ماهر — طالبة مالتيميديا، مصممة ومبدعة في التصميم البصري والأنيميشن وأتمتة الذكاء الاصطناعي.">
+<title>زينب ماهر — بورتفوليو</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f8f4ef; --bg2:#f1e9e1; --ink:#2b2320; --muted:#8a7f76;
+  --accent:#a15c52; --accent-soft:#e8d5cf; --gold:#c19a6b;
+  --card:#fffdfa; --line:#e6dcd2; --dark:#241d1a;
+  --serif:"Amiri",serif; --sans:"Tajawal",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.8;overflow-x:hidden}
+::selection{background:var(--accent);color:#fff}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1150px,calc(100% - 48px));margin:auto}
+/* ---------- header ---------- */
+header{position:fixed;top:0;right:0;left:0;z-index:50;transition:.35s}
+header.scrolled{background:rgba(248,244,239,.85);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:var(--serif);font-size:26px;font-weight:700}
+.brand em{color:var(--accent);font-style:normal}
+.navlinks{display:flex;gap:30px;font-size:14px;font-weight:500}
+.navlinks a{position:relative;padding:4px 0;color:#5c524b;transition:.25s}
+.navlinks a::after{content:"";position:absolute;bottom:0;right:0;width:0;height:2px;background:var(--accent);border-radius:2px;transition:.3s}
+.navlinks a:hover{color:var(--accent)}
+.navlinks a:hover::after{width:100%}
+/* ---------- hero ---------- */
+.hero{min-height:100vh;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;padding:130px 0 70px;position:relative}
+.hero .deco{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;z-index:-1}
+.d1{width:420px;height:420px;background:var(--accent-soft);top:8%;right:-120px}
+.d2{width:340px;height:340px;background:#efe0c9;bottom:5%;left:-100px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--accent);text-transform:uppercase}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--accent);border-radius:2px}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(52px,8.5vw,104px);line-height:1.15;margin:18px 0 6px}
+.hero h1 .hl{color:var(--accent);position:relative;display:inline-block}
+.hero h1 .hl svg{position:absolute;bottom:-6px;right:0;width:100%;height:22px}
+.hero h2{font-size:clamp(17px,2vw,21px);font-weight:500;color:#574c44;max-width:560px}
+.hero p.intro{color:var(--muted);font-size:15px;max-width:560px;margin-top:14px}
+.actions{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:50px;font-size:14px;font-weight:700;transition:.3s;border:1.5px solid var(--ink)}
+.btn.primary{background:var(--ink);color:#fff}
+.btn.primary:hover{background:var(--accent);border-color:var(--accent);transform:translateY(-3px);box-shadow:0 14px 30px rgba(161,92,82,.28)}
+.btn.ghost:hover{background:var(--ink);color:#fff;transform:translateY(-3px)}
+.photo-side{position:relative;display:grid;place-items:center}
+.arch{width:min(380px,86%);aspect-ratio:3/4;border-radius:190px 190px 24px 24px;overflow:hidden;position:relative;border:6px solid #fff;box-shadow:0 30px 70px rgba(43,35,32,.22)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.arch:hover img{transform:scale(1.05)}
+.ring{position:absolute;width:min(440px,98%);aspect-ratio:3/4;border:1.5px dashed var(--gold);border-radius:220px 220px 30px 30px;animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(0)}}
+.ring{animation:none}
+.badge{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 16px;font-size:12px;font-weight:700;box-shadow:0 12px 30px rgba(43,35,32,.12);display:flex;align-items:center;gap:8px;animation:float 5s ease-in-out infinite}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.b1{top:12%;right:-4%}.b2{bottom:16%;left:-6%;animation-delay:2.2s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+/* ---------- marquee ---------- */
+.marquee{background:var(--dark);color:#efe6dc;padding:18px 0;overflow:hidden;direction:ltr}
+.marquee-track{display:flex;gap:44px;width:max-content;animation:mq 26s linear infinite;font-family:var(--serif);font-size:20px;white-space:nowrap}
+.marquee-track span i{color:var(--gold);font-style:normal;margin:0 20px}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* ---------- sections ---------- */
+section{padding:96px 0;position:relative}
+.sec-head{margin-bottom:52px}
+.sec-head .eyebrow{margin-bottom:10px}
+.sec-head h2{font-family:var(--serif);font-size:clamp(36px,5vw,56px);font-weight:700;line-height:1.25}
+.sec-head p{color:var(--muted);font-size:15px;max-width:520px;margin-top:8px}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:start}
+.quote{font-family:var(--serif);font-size:clamp(24px,3vw,32px);line-height:1.7;color:var(--accent);border-right:3px solid var(--accent);padding-right:22px}
+.about-copy{color:#6d625a;font-size:15px}
+.about-copy p+p{margin-top:14px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.tag{background:var(--card);border:1px solid var(--line);padding:8px 16px;border-radius:40px;font-size:12.5px;font-weight:600;color:#6d625a;transition:.25s}
+.tag:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+/* services */
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.service{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px 22px;min-height:210px;transition:.35s;position:relative;overflow:hidden}
+.service::before{content:"";position:absolute;inset:auto -30% -60% auto;width:170px;height:170px;border-radius:50%;background:var(--accent-soft);opacity:0;transition:.4s}
+.service:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(43,35,32,.1);border-color:var(--accent-soft)}
+.service:hover::before{opacity:.7}
+.service .num{font-family:var(--serif);font-size:15px;color:var(--gold);font-weight:700}
+.service h3{font-family:var(--serif);font-size:22px;margin:44px 0 6px}
+.service p{font-size:13px;color:var(--muted)}
+/* projects */
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.project{background:var(--card);border:1px solid var(--line);border-radius:26px;overflow:hidden;transition:.4s}
+.project:hover{transform:translateY(-8px);box-shadow:0 28px 60px rgba(43,35,32,.14)}
+.p-visual{height:260px;overflow:hidden;position:relative;display:grid;place-items:center}
+.p-visual img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.project:hover .p-visual img{transform:scale(1.06)}
+.p-visual.cover{background:linear-gradient(135deg,#e9ddd2,#dfd0c2)}
+.p-visual.cover .vl{font-family:var(--serif);font-size:clamp(26px,3vw,36px);font-weight:700;color:#6b5546;text-align:center;line-height:1.4}
+.p-visual.cover small{display:block;text-align:center;font-size:11px;letter-spacing:.14em;color:#937d6b;margin-top:8px;font-weight:700}
+.p-visual .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(36,29,26,.35),transparent 55%)}
+.p-body{padding:24px 26px 26px}
+.p-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.p-type{font-size:11px;font-weight:800;color:var(--accent);letter-spacing:.04em}
+.status{font-size:10.5px;font-weight:700;border:1px solid var(--line);border-radius:40px;padding:5px 12px;color:var(--muted);white-space:nowrap}
+.p-body h3{font-family:var(--serif);font-size:25px;margin:12px 0 4px}
+.p-body>p{font-size:13.5px;color:var(--muted);margin:8px 0 14px}
+.meta{font-size:11.5px;color:#9b9088;border-top:1px solid var(--line);padding-top:12px}
+.p-link{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-size:13px;font-weight:800;color:var(--accent)}
+.p-link .arr{transition:.3s}
+.p-link:hover .arr{transform:translateX(-5px)}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px}
+.skill h3{font-size:13px;font-weight:800;letter-spacing:.06em;color:var(--gold);display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.skill h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.skill ul{list-style:none}
+.skill li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:14px;color:#6d625a;display:flex;justify-content:space-between}
+.skill li:last-child{border:0}
+.skill li b{color:var(--accent);font-size:12px;font-weight:700}
+/* learning */
+.learning{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.learn-card{background:linear-gradient(150deg,#2e2622,#241d1a);color:#efe6dc;border-radius:24px;padding:32px;transition:.35s;border:1px solid #3a312c}
+.learn-card:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(36,29,26,.3)}
+.learn-card .eyebrow{color:var(--gold)}.learn-card .eyebrow::before{background:var(--gold)}
+.learn-card h3{font-family:var(--serif);font-size:26px;margin:12px 0 8px}
+.learn-card p{font-size:13.5px;color:#c9bdb2;margin-bottom:16px}
+.learn-card .p-link{color:var(--gold)}
+/* contact */
+.contact-sec{background:var(--dark);color:#f6efe7;border-radius:40px;margin:0 auto 40px;width:min(1150px,calc(100% - 48px));padding:80px 0;text-align:center;position:relative;overflow:hidden}
+.contact-sec::before{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(193,154,107,.22),transparent 65%);top:-200px;left:-140px}
+.contact-sec h2{font-family:var(--serif);font-size:clamp(34px,5vw,60px);margin:14px 0 10px}
+.contact-sec p{color:#c9bdb2;font-size:15px;max-width:520px;margin:0 auto}
+.email{display:inline-flex;align-items:center;gap:10px;margin-top:26px;font-size:clamp(17px,2.4vw,22px);font-weight:700;border-bottom:2px solid var(--gold);padding-bottom:6px;transition:.3s;direction:ltr}
+.email:hover{color:var(--gold);gap:16px}
+.socials{display:flex;justify-content:center;gap:12px;margin-top:36px;flex-wrap:wrap}
+.soc{border:1px solid #443a34;border-radius:50px;padding:11px 22px;font-size:13.5px;font-weight:700;color:#e6d9cb;transition:.3s}
+.soc:hover{background:var(--gold);border-color:var(--gold);color:var(--dark);transform:translateY(-3px)}
+footer{padding:26px 0 34px;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+/* reveal */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+ .hero{grid-template-columns:1fr;padding:120px 0 60px;text-align:center;gap:44px}
+ .hero h2,.hero p.intro{margin-inline:auto}
+ .actions{justify-content:center}
+ .photo-side{order:-1}
+ .arch{width:min(300px,80%)}
+ .services{grid-template-columns:1fr 1fr}
+ .projects,.learning{grid-template-columns:1fr}
+ .skills{grid-template-columns:1fr 1fr}
+ .about-grid{grid-template-columns:1fr;gap:30px}
+ .navlinks{display:none}
+ .b1{right:0}.b2{left:0}
+}
+@media(max-width:560px){
+ .services,.skills{grid-template-columns:1fr}
+ .badge{display:none}
+}
+</style>
+</head>
+<body>
+
+<header id="hdr"><div class="wrap nav">
+<a class="brand" href="#home">زينب<em>.</em></a>
+<nav class="navlinks">
+<a href="#about">عنّي</a><a href="#services">ماذا أفعل</a><a href="#projects">أعمالي</a><a href="#skills">مهاراتي</a><a href="#learning">تعلّمي</a><a href="#contact">تواصل</a>
+</nav>
+<a class="btn ghost" style="padding:9px 20px;font-size:13px" href="#contact">وظّفيني ✦</a>
+</div></header>
+
+<main>
+<div class="wrap">
+<section class="hero" id="home">
+<div class="deco d1"></div><div class="deco d2"></div>
+<div class="reveal in">
+<div class="eyebrow">تصميم · أنيميشن · أتمتة ذكية</div>
+<h1>أنا زينب <span class="hl">ماهر<svg viewBox="0 0 200 22" fill="none"><path d="M3 16 C 60 6, 140 6, 197 14" stroke="#a15c52" stroke-width="5" stroke-linecap="round"/></svg></span></h1>
+<h2>عقلٌ مبدع يستكشف تقاطع التصميم مع التقنية، وأحوّل الأفكار إلى تجارب بصرية مدروسة.</h2>
+<p class="intro">طالبة مالتيميديا من غزة، فلسطين. شغوفة بالسرد البصري والأنيميشن وأتمتة العمليات بالذكاء الاصطناعي — أتعلّم بالممارسة، وأبني بعناية.</p>
+<div class="actions">
+<a class="btn primary" href="#projects">شاهدي أعمالي ↓</a>
+<a class="btn ghost" href="#contact">تواصلي معي</a>
+</div>
+</div>
+<div class="photo-side reveal in">
+<div class="ring"></div>
+<div class="arch"><img src="photo.jpg" alt="زينب ماهر"></div>
+<div class="badge b1"><span class="dot"></span> متاحة للعمل الحر</div>
+<div class="badge b2">✦ مالتيميديا · غزة</div>
+</div>
+</section>
+</div>
+
+<div class="marquee"><div class="marquee-track">
+<span>تصميم جرافيك<i>✦</i>هوية بصرية<i>✦</i>أنيميشن ثنائي الأبعاد<i>✦</i>سرد بصري<i>✦</i>أتمتة الذكاء الاصطناعي<i>✦</i>محتوى توعوي<i>✦</i></span>
+<span>تصميم جرافيك<i>✦</i>هوية بصرية<i>✦</i>أنيميشن ثنائي الأبعاد<i>✦</i>سرد بصري<i>✦</i>أتمتة الذكاء الاصطناعي<i>✦</i>محتوى توعوي<i>✦</i></span>
+</div></div>
+
+<div class="wrap">
+<section id="about">
+<div class="sec-head reveal"><div class="eyebrow">01 — تعريف</div><h2>نبذة عنّي</h2></div>
+<div class="about-grid">
+<div class="quote reveal">«أحب صناعة أشياء تتحدث وتصل بالأفكار إلى الناس — أحوّل المجرّد إلى شيءٍ ملموس.»</div>
+<div class="about-copy reveal">
+<p>أنا زينب ماهر، طالبة مالتيميديا مقيمة في غزة، فلسطين. بدأ اهتمامي بالفن والألوان والتعبير البصري، ثم توسّع ليشمل إنتاج الوسائط المتعددة والأنيميشن والتقنيات الناشئة.</p>
+<p>أتعلّم عبر التجريب والمشاريع العملية، وأهتم بشكل خاص بكيفية دعم الذكاء الاصطناعي والأتمتة للعمل الإبداعي وحل المشكلات اليومية. أرى التقنية أداةً تُوسّع الإبداع الإنساني — لا بديلاً عنه.</p>
+<div class="tags"><span class="tag">سرد بصري</span><span class="tag">حلّ إبداعي للمشكلات</span><span class="tag">التعلم بالبناء</span></div>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="sec-head reveal"><div class="eyebrow">02 — خبراتي</div><h2>ماذا أفعل</h2><p>ممارسة متنامية عبر الاتصال البصري والتقنية العملية.</p></div>
+<div class="services">
+<article class="service reveal"><div class="num">٠١</div><h3>تصميم جرافيك</h3><p>اتصال بصري، محتوى رقمي، ومواد توعوية.</p></article>
+<article class="service reveal"><div class="num">٠٢</div><h3>مالتيميديا وأنيميشن</h3><p>سرد بصري وحركة وإنتاج وسائط متعددة.</p></article>
+<article class="service reveal"><div class="num">٠٣</div><h3>ذكاء اصطناعي وأتمتة</h3><p>استكشاف مسارات عمل تربط الأدوات وتختصر الجهد المتكرر.</p></article>
+<article class="service reveal"><div class="num">٠٤</div><h3>تقنية إبداعية</h3><p>دمج التفكير الإبداعي مع أدوات رقمية في المتناول.</p></article>
+</div>
+</section>
+
+<section id="projects">
+<div class="sec-head reveal"><div class="eyebrow">03 — أعمال مختارة</div><h2>المشاريع والممارسة</h2><p>مختارات من أعمال مكتملة، مساهمات فريق، وتوثيق للتعلم — مع توضيح حالة كل مشروع.</p></div>
+<div class="projects">
+
+<article class="project reveal">
+<div class="p-visual cover"><div><div class="vl">شاشتي آمنة</div><small>أمان رقمي · حملة توعوية</small></div></div>
+<div class="p-body"><div class="p-top"><span class="p-type">توعية رقمية / أنيميشن</span><span class="status">مساهمة ضمن فريق</span></div>
+<h3>Shashti Amna — شاشتي آمنة</h3>
+<p>حملة توعية رقمية تعالج الابتزاز الإلكتروني وممارسات استخدام أكثر أماناً للإنترنت للنساء والفتيات في غزة، وتجمع محتوى توعوياً مع شخصية وأنيميشن «أمينة» ضمن حملة واحدة.</p>
+<div class="meta">محتوى الحملة · شخصية أمينة · أنيميشن توعوي · عمل جماعي</div>
+<a class="p-link" href="https://www.instagram.com/shashtycampain/" target="_blank" rel="noopener">شاهدي الحملة على إنستغرام <span class="arr">←</span></a>
+</div></article>
+
+<article class="project reveal">
+<div class="p-visual"><img src="assets/projects/kids-plant-the-world.png" alt="سلسلة تصاميم Kids Plante The World"><div class="shade"></div></div>
+<div class="p-body"><div class="p-top"><span class="p-type">تصميم جرافيك / توعية</span><span class="status">مكتمل</span></div>
+<h3>Kids Plante The World</h3>
+<p>سلسلة تصاميم ترويجية وتعليمية من ثلاثة أجزاء موجّهة للأطفال، تشجّع على الوعي البيئي والعناية بالنباتات عبر محتوى بصري ودود.</p>
+<div class="meta">Adobe Photoshop · تصميم حملات · إنفوجرافيك تعليمي</div>
+<a class="p-link" href="mailto:zainabmaher087@gmail.com?subject=Kids%20Plante%20The%20World">اسألي عن هذا المشروع <span class="arr">←</span></a>
+</div></article>
+
+<article class="project reveal">
+<div class="p-visual"><img src="assets/projects/gogh-it-brand-identity.png" alt="هوية Gogh It البصرية"><div class="shade"></div></div>
+<div class="p-body"><div class="p-top"><span class="p-type">هوية بصرية / براندينج</span><span class="status">مكتمل</span></div>
+<h3>Gogh It Art Store</h3>
+<p>هوية بصرية شاملة لمتجر لوازم فنية، مستوحاة من علاقة فان جوخ باللون والضوء. تشمل دليل هوية Brand Guidelines وتطبيقات عملية للقرطاسية.</p>
+<div class="meta">تصميم شعار · دليل الهوية · نظام ألوان · تايبوغرافي · تطبيقات</div>
+<a class="p-link" href="mailto:zainabmaher087@gmail.com?subject=Gogh%20It%20Brand%20Identity">اسألي عن هذا المشروع <span class="arr">←</span></a>
+</div></article>
+
+<article class="project reveal">
+<div class="p-visual"><img src="assets/projects/elini-animation.png" alt="لقطة من أنيميشن Elini"><div class="shade"></div></div>
+<div class="p-body"><div class="p-top"><span class="p-type">أنيميشن ثنائي الأبعاد</span><span class="status">مكتمل</span></div>
+<h3>Elini — أول يوم في الجامعة</h3>
+<p>أنيميشن 2D قصير كوميدي أُنجز بالكامل ببرنامج Moho. تتبّع إيليني (18 عاماً) في أول أيامها الجامعية، حيث يتحوّل استيقاظٌ متأخر إلى سباق للحاق بالمحاضرة مع لحظات طريفة وخفيفة.</p>
+<div class="meta">Moho · أنيميشن شخصيات 2D · سرد بصري</div>
+<a class="p-link" href="mailto:zainabmaher087@gmail.com?subject=Elini%202D%20Animation">اسألي عن هذا المشروع <span class="arr">←</span></a>
+</div></article>
+
+<article class="project reveal">
+<div class="p-visual cover" style="background:linear-gradient(135deg,#dfe6e1,#cfdcd4)"><div><div class="vl">نظام أتمتة البريد</div><small>Google Apps Script · أتمتة</small></div></div>
+<div class="p-body"><div class="p-top"><span class="p-type">أتمتة مسارات العمل</span><span class="status">مُنفَّذ ومُختبَر</span></div>
+<h3>Email Automation System</h3>
+<p>مسار عمل مؤتمت للبريد الإلكتروني باستخدام Google Apps Script وGoogle Sheets لمعالجة نماذج الإرسال وإشعارات مخصّصة ورسائل تأكيد بهوية بصرية — اختُبر بنجاح.</p>
+<div class="meta">Google Apps Script · Google Sheets · HTML Email</div>
+<a class="p-link" href="mailto:zainabmaher087@gmail.com?subject=Email%20Automation">اسألي عن هذا المشروع <span class="arr">←</span></a>
+</div></article>
+
+</div>
+</section>
+
+<section id="skills">
+<div class="sec-head reveal"><div class="eyebrow">04 — عدّتي</div><h2>المهارات والأدوات</h2></div>
+<div class="skills">
+<div class="skill reveal"><h3>تصميم ووسائط</h3><ul><li>Adobe Illustrator <b>متقدمة</b></li><li>Adobe Photoshop <b>متقدمة</b></li><li>Adobe Premiere Pro <b>جيدة</b></li><li>Moho <b>جيدة</b></li></ul></div>
+<div class="skill reveal"><h3>ذكاء اصطناعي وأتمتة</h3><ul><li>n8n</li><li>Google Apps Script</li><li>Zapier</li><li>أدوات الذكاء الاصطناعي وتصميم الأوامر</li><li>APIs / Webhooks <b>أتعلمها</b></li></ul></div>
+<div class="skill reveal"><h3>ويب ومسارات عمل</h3><ul><li>HTML &amp; CSS</li><li>JavaScript <b>أتعلمها</b></li><li>GitHub</li><li>Google Sheets</li></ul></div>
+</div>
+</section>
+
+<section id="learning">
+<div class="sec-head reveal"><div class="eyebrow">05 — أتعلّم علناً</div><h2>توثيق رحلة التعلم</h2><p>أوثّق ما أتعلّمه، أختبر الأفكار، وأتحسّن بالممارسة.</p></div>
+<div class="learning">
+<div class="learn-card reveal"><div class="eyebrow">GitHub / مستودع المقرر</div><h3>AI Automation Course</h3><p>مستودع مقرر أتابعه للتعلّم المنظّم والعملي في أتمتة الذكاء الاصطناعي — وهو مادة تعليمية وليس منتجاً مستقلاً.</p>
+<a class="p-link" href="https://github.com/ZainabMaher/ai-automation-course" target="_blank" rel="noopener">افتحي المستودع <span class="arr">←</span></a></div>
+<div class="learn-card reveal"><div class="eyebrow">توثيق شخصي</div><h3>AI Automation Portfolio</h3><p>مستودعي الخاص لتوثيق رحلة التعلم وتنظيم أدلة المشاريع. بعض الأقسام ما زالت قوالب قيد التطوير.</p>
+<a class="p-link" href="https://github.com/ZainabMaher/Zainab-Ai-Automation-Cource-Portfolio" target="_blank" rel="noopener">افتحي توثيقي <span class="arr">←</span></a></div>
+</div>
+</section>
+</div>
+
+<section class="contact-sec" id="contact">
+<div class="wrap reveal">
+<div class="eyebrow" style="justify-content:center">06 — لنعمل معاً</div>
+<h2>عندك فكرة؟ لنصنعها واقعاً ✦</h2>
+<p>سواء تصميم، أنيميشن، أو أتمتة ذكية — يسعدني سماع مشروعك والمساعدة في إنجازه.</p>
+<a class="email" href="mailto:zainabmaher087@gmail.com">zainabmaher087@gmail.com ←</a>
+<div class="socials">
+<a class="soc" href="https://github.com/ZainabMaher" target="_blank" rel="noopener">GitHub ↗</a>
+<a class="soc" href="https://mostaql.com/u/Zaina_2004/portfolio" target="_blank" rel="noopener">مستقل ↗</a>
+<a class="soc" href="https://www.instagram.com/shashtycampain/" target="_blank" rel="noopener">إنستغرام ↗</a>
+</div>
+</div>
+</section>
+
+<div class="wrap"><footer>
+<span>© 2026 زينب ماهر — جميع الحقوق محفوظة</span>
+<span>صُنع بحب في غزة ✦</span>
+</footer></div>
+</main>
+
+<script>
+const hdr=document.getElementById('hdr');
+addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>40));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
